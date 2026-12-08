@@ -1,18 +1,18 @@
 {
-  "editor:toggle-highlight-orange": [
-    {
-      "modifiers": [
-        "Alt"
-      ],
-      "key": "Q"
-    }
-  ],
   "editor:toggle-highlight": [
     {
       "modifiers": [
         "Alt"
       ],
       "key": "P"
+    }
+  ],
+  "editor:toggle-highlight-red": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "H"
     }
   ]
 }
