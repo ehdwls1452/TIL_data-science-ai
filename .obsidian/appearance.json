@@ -1,5 +1,6 @@
 {
   "cssTheme": "Baseline",
-  "accentColor": "#f97339",
-  "showRibbon": true
+  "accentColor": "#f5915c",
+  "showRibbon": true,
+  "translucency": true
 }
